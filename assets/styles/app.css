@@ -1,3 +1,23 @@
 body {
-    background-color: skyblue;
+    background-color: rgb(230, 229, 221);
 }
+
+table {
+    background-color: white;
+    border: solid 2px black;
+    font-family: arial, sans-serif;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+td, th {
+    border: 1px solid #dddddd;
+    text-align: left;
+    padding: 8px;
+}
+
+tr:nth-child(even) {
+    background-color: #e8e8e8;
+}
+
+
